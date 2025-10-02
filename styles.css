@@ -1,0 +1,60 @@
+body {
+    background-color: rgb(252, 255, 240);
+}
+
+header {
+    text-align: center;
+    justify-content: center;
+    border: 2px solid rgb(82, 87, 161);
+    background-color: rgb(157, 177, 227);
+}
+
+nav {
+    margin: 10px;
+    text-align: center;
+    border: 2px solid rgb(82, 87, 161);
+    background-color: rgb(157, 177, 227);
+}
+
+section {
+    margin-top: 10px;
+    width:950px;
+    float: left;
+    padding: 10px;
+    border: 2px solid black;
+    background-color: aliceblue;
+}
+
+aside {
+    margin-top: 10px;
+    float: left;
+    border: 2px solid black;
+    position: absolute;
+    right: 30px;
+    padding: 20px;
+    width: 400px;
+    background-color: aliceblue;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border: 2px solid black;
+    background-color: rgb(157, 177, 227);
+    text-align: center;
+}
+
+/*Styling elements*/
+a {
+    text-decoration: none;
+}
+
+#subtitle, a {
+    color: rgb(18, 18, 88);
+}
+
+h1, footer p {
+    color: rgb(27, 14, 67);
+}
